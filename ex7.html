@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<title>Taula B. Resultat</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 8px;
+    font-family: "Times New Roman", serif;
+    font-size: 11px;
+    color: black;
+}
+
+.browserbar {
+    height: 13px;
+    background: #eee;
+    border: 1px solid #d5d5d5;
+    font: 10px Arial, sans-serif;
+    padding-left: 4px;
+}
+
+.caption {
+    text-align: center;
+    height: 17px;
+    padding-top: 3px;
+}
+
+.layout {
+    border: 1px solid #999;
+    display: grid;
+    grid-template-columns: 32% 32% 36%;
+    grid-template-rows: 52px 35px 103px 68px 34px;
+    gap: 1px;
+    background: white;
+    padding: 1px;
+}
+
+.panel {
+    overflow: hidden;
+}
+
+.form {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    background: blue;
+    text-align: center;
+    padding: 2px;
+}
+
+.form h3 {
+    margin: 0 0 7px;
+    font-size: 12px;
+}
+
+.field {
+    display: block;
+    width: 63px;
+    height: 11px;
+    border: 1px solid #bbb;
+    border-radius: 2px;
+    background: white;
+    margin: 1px auto 4px;
+}
+
+.form .tiny {
+    margin-top: 2px;
+}
+
+.form button {
+    font-size: 9px;
+    line-height: 11px;
+    padding: 0 5px;
+}
+
+.yellow {
+    grid-column: 1;
+    grid-row: 3 / span 2;
+    background: yellow;
+    text-align: center;
+    padding: 2px;
+}
+
+.yellow h3 {
+    margin: 0 0 17px;
+    font-size: 13px;
+}
+
+.tabletitle {
+    line-height: 12px;
+}
+
+.mini {
+    border-collapse: collapse;
+    margin: 2px auto;
+    font-size: 10px;
+}
+
+.mini td {
+    border: 1px solid #777;
+    width: 13px;
+    height: 13px;
+    padding: 0;
+}
+
+.red {
+    grid-column: 2 / span 2;
+    grid-row: 1;
+    background: red;
+    padding: 2px;
+}
+
+.red h3 {
+    margin: 0 0 7px;
+    font-size: 12px;
+}
+
+.red p {
+    margin: 0;
+    font-size: 11px;
+}
+
+.gray {
+    grid-column: 2 / span 2;
+    grid-row: 2;
+    background: #999;
+    text-align: center;
+    padding: 2px;
+}
+
+.gray h3 {
+    margin: 0 0 8px;
+    font-size: 12px;
+}
+
+.gray a {
+    color: purple;
+    text-decoration: underline;
+}
+
+.pink {
+    grid-column: 2;
+    grid-row: 3;
+    background: #ff0055;
+    padding: 3px;
+}
+
+.pink h3 {
+    margin: 0 0 6px;
+    font-size: 12px;
+}
+
+.pink ol {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 11px;
+}
+
+.green {
+    grid-column: 3;
+    grid-row: 3;
+    background: #00f45a;
+    padding: 3px;
+}
+
+.green h3 {
+    margin: 26px 0 8px;
+    font-size: 12px;
+}
+
+.green ul {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 11px;
+}
+
+.purple {
+    grid-column: 2 / span 2;
+    grid-row: 4;
+    background: #6200ff;
+    text-align: center;
+    padding: 2px;
+}
+
+.purple h3 {
+    margin: 0 0 8px;
+    font-size: 12px;
+}
+
+.purple img {
+    width: 107px;
+    height: 40px;
+}
+
+.bluegray {
+    grid-column: 1 / span 3;
+    grid-row: 5;
+    background: #a9bdcc;
+    text-align: center;
+    padding: 2px;
+}
+
+.bluegray h3 {
+    margin: 0 0 8px;
+    font-size: 12px;
+}
+
+.bluegray code {
+    font-size: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="browserbar">
+    ◉ Control A. Web 2010-2011 Taul... ✚
+</div>
+
+<div class="caption">
+    Taula B. Resultat
+</div>
+
+<main class="layout">
+
+    <!-- Formulari -->
+    <section class="panel form">
+        <h3>Formulari</h3>
+
+        <label>Nom: <span class="field"></span></label>
+        <label>P: <span class="field"></span></label>
+
+        <div class="tiny">
+            SQR: <label>□</label>
+        </div>
+
+        <div class="tiny">
+            Professió:
+            <label>□ Estudiant □ Treball</label>
+        </div>
+
+        <div class="tiny">
+            Estat Civil:
+            <label>○ Sí ○ No</label>
+        </div>
+
+        <div class="tiny">
+            Edat:
+            <button>Entre 16 i 20</button>
+        </div>
+
+        <div class="tiny">
+            <button>Enviar</button>
+            <button>Borrar</button>
+        </div>
+    </section>
+
+    <!-- Estils de lletres -->
+    <section class="panel red">
+        <h3>Aquí provar tots els estils de lletres</h3>
+
+        <p>
+            <b>Negreta</b>
+            <i>Itàlica</i>
+            <u>marcada</u>
+            <span style="background:orange">Destacada</span>
+            <del>"Entre cometes"</del>
+            Lletra petita
+            <b>Remarcada</b>
+            <br>
+            = 1, m<sup>2</sup>
+        </p>
+    </section>
+
+    <!-- Enllaços -->
+    <section class="panel gray">
+        <h3>Aquí provar tots els tipus d'enllaços</h3>
+
+        <a href="#">Tornar al menu</a> |
+        <a href="#">Tornar a la Taula A</a> |
+        <a href="#">Escriptura</a> |
+        <a href="https://www.google.com">Google</a> |
+        <a href="#">Calendari</a>
+    </section>
+
+    <!-- Taula -->
+    <section class="panel yellow">
+        <h3>Inserirem un altre taula</h3>
+
+        <div class="tabletitle">
+            Taula<br>
+            Prova
+        </div>
+
+        <table class="mini">
+            <tr>
+                <td>A</td>
+                <td>B</td>
+                <td>C</td>
+                <td>D</td>
+            </tr>
+            <tr>
+                <td>E</td>
+                <td></td>
+                <td></td>
+                <td>F</td>
+            </tr>
+            <tr>
+                <td>H</td>
+                <td>I</td>
+                <td>G</td>
+                <td></td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Llista ordenada -->
+    <section class="panel pink">
+        <h3>Exemple de llistes ordenades</h3>
+
+        <ol>
+            <li>Aplicacions Web</li>
+            <li>Sistemes operatius en xarxa</li>
+            <li>Seguretat</li>
+            <li>Bases de dades</li>
+        </ol>
+    </section>
+
+    <!-- Llista desordenada -->
+    <section class="panel green">
+        <h3>Exemple de llistes desordenades</h3>
+
+        <ul>
+            <li>Aplicacions Web</li>
+            <li>Sistemes operatius en xarxa</li>
+            <li>Seguretat</li>
+            <li>Bases de dades</li>
+        </ul>
+    </section>
+
+    <!-- Imatge -->
+    <section class="panel purple">
+        <h3>Imatge</h3>
+
+        <img src="imatge.png" alt="Imatge de codi font">
+    </section>
+
+    <!-- Codi font -->
+    <section class="panel bluegray">
+        <h3>Aquí hi anirà el codi font</h3>
+
+        <code>
+            function comprovar(){
+                if (document.f1.nom.value==""){
+                    alert("Això No potser!");
+                    return 0;
+                }
+            }
+        </code>
+    </section>
+
+</main>
+
+</body>
+</html>
