@@ -2,189 +2,59 @@
 <html lang="ca">
 <head>
 <meta charset="UTF-8">
-<title>Control A. Web 2010-2011 Taula A</title>
-
+<title>Control A. Web 2010-2011 Taula</title>
 <style>
-body {
-    font-family: "Times New Roman", Times, serif;
-    font-size: 13px;
-    margin: 15px 13px;
-}
-
-h1 {
-    font-size: 24px;
-    margin: 4px 0 8px;
-}
-
-ol {
-    padding-left: 24px;
-    margin-top: 0;
-    margin-bottom: 8px;
-}
-
-a {
-    color: #551a8b;
-    text-decoration: underline;
-}
-
-.titol {
-    text-align: center;
-    font-size: 13px;
-    margin: 0 0 0;
-    height: 17px;
-}
-
-/* Taula principal */
-.taula {
-    position: relative;
-    width: 100%;
-    height: 268px;
+  table.estructura {
+    width: 505px;
     border: 1px solid #999;
-    box-sizing: border-box;
-    background: white;
-}
+    border-collapse: separate;
+    border-spacing: 1px;
+  }
+  table.estructura caption { text-align: center; }
+  table.estructura td { padding: 0; }
 
-/* Estil general de les cel·les */
-.celda {
-    position: absolute;
-    box-sizing: border-box;
-    border: 1px solid #ccc;
-    padding: 2px;
-    font-size: 12px;
-}
-
-/* Cel·la blava */
-.blau {
-    left: 0;
-    top: 0;
-    width: 37.8%;
-    height: 47%;
-    background: #0000ff;
-    text-align: center;
-    vertical-align: top;
-}
-
-/* Cel·la groga */
-.groc {
-    left: 0;
-    top: 47.5%;
-    width: 37.8%;
-    height: 46%;
-    background: #ffff00;
-    text-align: center;
-}
-
-/* Cel·la vermella */
-.vermell {
-    left: 37.8%;
-    top: 0;
-    width: 61.8%;
-    height: 11.5%;
-    background: #ff0000;
-}
-
-/* Cel·la grisa */
-.gris {
-    left: 37.8%;
-    top: 12.2%;
-    width: 61.8%;
-    height: 11.5%;
-    background: #999999;
-    text-align: right;
-}
-
-/* Cel·la rosa */
-.rosa {
-    left: 37.8%;
-    top: 24.4%;
-    width: 29.1%;
-    height: 45.5%;
-    background: #ff0050;
-}
-
-/* Cel·la verda */
-.verd {
-    left: 66.8%;
-    top: 24.4%;
-    width: 32.8%;
-    height: 45.5%;
-    background: #00f04b;
-    display: flex;
-    align-items: flex-end;
-}
-
-/* Cel·la lila */
-.lila {
-    left: 37.8%;
-    top: 70.5%;
-    width: 61.8%;
-    height: 23%;
-    background: #6000ff;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-/* Peu de taula */
-.peu {
-    left: 0;
-    top: 94%;
-    width: 100%;
-    height: 5.5%;
-    background: #b0c4d2;
-    text-align: center;
-    padding: 0;
-}
+  td.formulari { background: #0000ff; height: 124px; width: 190px; vertical-align: top; text-align: center; }
+  td.altra     { background: #ffff00; width: 190px; vertical-align: top; text-align: center; }
+  td.estils    { background: #ff0000; height: 30px; vertical-align: middle; text-align: left; }
+  td.enllacos  { background: #808080; height: 30px; vertical-align: middle; text-align: right; }
+  td.ordenades { background: #ff0044; width: 150px; height: 122px; vertical-align: top; text-align: left; }
+  td.desordenades { background: #00ff55; width: 165px; vertical-align: bottom; text-align: right; }
+  td.imatge    { background: #5500ff; height: 62px; vertical-align: middle; text-align: center; }
+  td.font      { background: #aabbcc; height: 14px; text-align: center; vertical-align: middle; }
 </style>
 </head>
-
 <body>
 
 <h1>Menú</h1>
-
 <ol>
-    <li><a href="#taulaA">Taula A. Estructura</a></li>
-    <li><a href="#taulaB">Taula B. Resultat</a></li>
-    <li><a href="#objecte">Objecte Insertat</a></li>
+  <li><a href="taulaA.html">Taula A. Estructura</a></li>
+  <li><a href="taulaB.html">Taula B. Resultat</a></li>
+  <li><a href="objecte.html">Objecte Insertat</a></li>
 </ol>
 
-<div class="titol" id="taulaA">Taula A. Estructura</div>
-
-<div class="taula">
-
-    <div class="celda blau">
-        Aquí va el formulari
-    </div>
-
-    <div class="celda groc">
-        Inserirem un altre taula
-    </div>
-
-    <div class="celda vermell">
-        Aquí provar alguns estils de lletres
-    </div>
-
-    <div class="celda gris">
-        Aquí provar tots els tipus d'enllaços
-    </div>
-
-    <div class="celda rosa">
-        Exemple de llistes ordenades
-    </div>
-
-    <div class="celda verd">
-        Exemple de llistes desordenades
-    </div>
-
-    <div class="celda lila">
-        Inserirem una imatge
-    </div>
-
-    <div class="celda peu">
-        Aquí hi anirà el codi font
-    </div>
-
-</div>
+<table class="estructura">
+  <caption>Taula A. Estructura</caption>
+  <tr>
+    <td class="formulari" rowspan="3">Aquí va el formulari</td>
+    <td class="estils" colspan="2">Aquí provar alguns estils de lletres</td>
+  </tr>
+  <tr>
+    <td class="enllacos" colspan="2">Aquí provar tots els tipus d'enllaços</td>
+  </tr>
+  <tr>
+    <td class="ordenades" rowspan="2">Exemple de llistes ordenades</td>
+    <td class="desordenades" rowspan="2">Exemple de llistes desordenades</td>
+  </tr>
+  <tr>
+    <td class="altra" rowspan="2">Inserirem un altre taula</td>
+  </tr>
+  <tr>
+    <td class="imatge" colspan="2">Inserirem una imatge</td>
+  </tr>
+  <tr>
+    <td class="font" colspan="3">Aquí hi anirà el codi font</td>
+  </tr>
+</table>
 
 </body>
 </html>
