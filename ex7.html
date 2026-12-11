@@ -2,368 +2,136 @@
 <html lang="ca">
 <head>
 <meta charset="UTF-8">
-<title>Taula B. Resultat</title>
-
+<title>Control A. Web 2010-2011 Taula B</title>
 <style>
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 8px;
-    font-family: "Times New Roman", serif;
-    font-size: 11px;
-    color: black;
-}
-
-.browserbar {
-    height: 13px;
-    background: #eee;
-    border: 1px solid #d5d5d5;
-    font: 10px Arial, sans-serif;
-    padding-left: 4px;
-}
-
-.caption {
-    text-align: center;
-    height: 17px;
-    padding-top: 3px;
-}
-
-.layout {
-    border: 1px solid #999;
-    display: grid;
-    grid-template-columns: 32% 32% 36%;
-    grid-template-rows: 52px 35px 103px 68px 34px;
-    gap: 1px;
-    background: white;
-    padding: 1px;
-}
-
-.panel {
-    overflow: hidden;
-}
-
-.form {
-    grid-column: 1;
-    grid-row: 1 / span 2;
-    background: blue;
-    text-align: center;
-    padding: 2px;
-}
-
-.form h3 {
-    margin: 0 0 7px;
-    font-size: 12px;
-}
-
-.field {
-    display: block;
-    width: 63px;
-    height: 11px;
-    border: 1px solid #bbb;
-    border-radius: 2px;
-    background: white;
-    margin: 1px auto 4px;
-}
-
-.form .tiny {
-    margin-top: 2px;
-}
-
-.form button {
-    font-size: 9px;
-    line-height: 11px;
-    padding: 0 5px;
-}
-
-.yellow {
-    grid-column: 1;
-    grid-row: 3 / span 2;
-    background: yellow;
-    text-align: center;
-    padding: 2px;
-}
-
-.yellow h3 {
-    margin: 0 0 17px;
-    font-size: 13px;
-}
-
-.tabletitle {
-    line-height: 12px;
-}
-
-.mini {
-    border-collapse: collapse;
-    margin: 2px auto;
-    font-size: 10px;
-}
-
-.mini td {
-    border: 1px solid #777;
-    width: 13px;
-    height: 13px;
-    padding: 0;
-}
-
-.red {
-    grid-column: 2 / span 2;
-    grid-row: 1;
-    background: red;
-    padding: 2px;
-}
-
-.red h3 {
-    margin: 0 0 7px;
-    font-size: 12px;
-}
-
-.red p {
-    margin: 0;
-    font-size: 11px;
-}
-
-.gray {
-    grid-column: 2 / span 2;
-    grid-row: 2;
-    background: #999;
-    text-align: center;
-    padding: 2px;
-}
-
-.gray h3 {
-    margin: 0 0 8px;
-    font-size: 12px;
-}
-
-.gray a {
-    color: purple;
-    text-decoration: underline;
-}
-
-.pink {
-    grid-column: 2;
-    grid-row: 3;
-    background: #ff0055;
-    padding: 3px;
-}
-
-.pink h3 {
-    margin: 0 0 6px;
-    font-size: 12px;
-}
-
-.pink ol {
-    margin: 0;
-    padding-left: 18px;
-    font-size: 11px;
-}
-
-.green {
-    grid-column: 3;
-    grid-row: 3;
-    background: #00f45a;
-    padding: 3px;
-}
-
-.green h3 {
-    margin: 26px 0 8px;
-    font-size: 12px;
-}
-
-.green ul {
-    margin: 0;
-    padding-left: 18px;
-    font-size: 11px;
-}
-
-.purple {
-    grid-column: 2 / span 2;
-    grid-row: 4;
-    background: #6200ff;
-    text-align: center;
-    padding: 2px;
-}
-
-.purple h3 {
-    margin: 0 0 8px;
-    font-size: 12px;
-}
-
-.purple img {
-    width: 107px;
-    height: 40px;
-}
-
-.bluegray {
-    grid-column: 1 / span 3;
-    grid-row: 5;
-    background: #a9bdcc;
-    text-align: center;
-    padding: 2px;
-}
-
-.bluegray h3 {
-    margin: 0 0 8px;
-    font-size: 12px;
-}
-
-.bluegray code {
-    font-size: 8px;
-}
+  body { font-family: "Times New Roman", serif; background: #fff; margin: 4px; }
+  h4.titol { text-align: center; font-weight: normal; margin: 4px 0; font-size: 13px; }
+  table.principal { width: 100%; border-collapse: separate; border-spacing: 3px; border: 1px solid #333; font-size: 13px; }
+  table.principal > tbody > tr > td { vertical-align: top; }
+  h3 { margin: 4px 0; font-size: 15px; }
+  .blau   { background: #0000ff; width: 170px; text-align: center; }
+  .groc   { background: #ffff00; text-align: center; }
+  .vermell{ background: #ff0000; }
+  .gris   { background: #808080; text-align: right; }
+  .rosa   { background: #ff0055; }
+  .verd   { background: #00ff55; }
+  .lila   { background: #5500ff; text-align: center; }
+  .codi   { background: #aabbcc; text-align: center; font-family: monospace; font-size: 10px; }
+  .vermell h3, .gris h3 { text-align: left; }
+  .gris h3 { text-align: right; }
+  .rosa h3, .verd h3 { text-align: center; }
+  .enllacos a { margin: 0 4px; }
+  .enllacos a.v { color: #551a8b; }
+  .formulari { font-size: 13px; line-height: 1.5; }
+  .formulari input[type=text] { width: 80px; }
+  .formulari textarea { width: 75px; height: 40px; vertical-align: top; }
+  .formulari select { font-size: 10px; }
+  table.prova { border-collapse: collapse; margin: 2px auto; background: #fff; }
+  table.prova td { border: 1px solid #000; width: 14px; height: 14px; padding: 1px 3px; font-size: 11px; font-family: sans-serif; text-align: left; }
+  img.imatge { width: 108px; height: 44px; background: #222; display: block; margin: 8px auto; }
 </style>
 </head>
-
 <body>
 
-<div class="browserbar">
-    ◉ Control A. Web 2010-2011 Taul... ✚
-</div>
+<h4 class="titol">Taula B. Resultat</h4>
 
-<div class="caption">
-    Taula B. Resultat
-</div>
-
-<main class="layout">
-
+<table class="principal">
+  <tr>
     <!-- Formulari -->
-    <section class="panel form">
-        <h3>Formulari</h3>
+    <td class="blau" rowspan="2">
+      <h3>Formulari</h3>
+      <form class="formulari" onsubmit="return false;">
+        Nom: <input type="text" name="nom"><br>
+        T: <input type="text" name="t"><br>
+        SOB: <textarea name="sob"></textarea><br>
+        Professió:
+        <input type="checkbox" checked> Estudiant
+        <input type="checkbox"> Treball<br>
+        Estat Civil:
+        <input type="radio" name="civil"> Sí
+        <input type="radio" name="civil" checked> No<br>
+        Edat:
+        <select>
+          <option>Entre 16 i 20</option>
+          <option>Entre 21 i 30</option>
+          <option>Més de 30</option>
+        </select><br>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Borrar">
+      </form>
+    </td>
 
-        <label>Nom: <span class="field"></span></label>
-        <label>P: <span class="field"></span></label>
+    <!-- Estils de lletra -->
+    <td class="vermell" colspan="2">
+      <h3>Aquí provar tots els estils de lletres</h3>
+      <b>Negreta</b> <i>Itàlica</i> <u>marcada</u> <em>Destacada</em>
+      "Entre comes" <small>Lletra petita</small> <strong>Remarcada</strong>
+      log<sub>e</sub> = 1, m<sup>2</sup>
+    </td>
+  </tr>
 
-        <div class="tiny">
-            SQR: <label>□</label>
-        </div>
-
-        <div class="tiny">
-            Professió:
-            <label>□ Estudiant □ Treball</label>
-        </div>
-
-        <div class="tiny">
-            Estat Civil:
-            <label>○ Sí ○ No</label>
-        </div>
-
-        <div class="tiny">
-            Edat:
-            <button>Entre 16 i 20</button>
-        </div>
-
-        <div class="tiny">
-            <button>Enviar</button>
-            <button>Borrar</button>
-        </div>
-    </section>
-
-    <!-- Estils de lletres -->
-    <section class="panel red">
-        <h3>Aquí provar tots els estils de lletres</h3>
-
-        <p>
-            <b>Negreta</b>
-            <i>Itàlica</i>
-            <u>marcada</u>
-            <span style="background:orange">Destacada</span>
-            <del>"Entre cometes"</del>
-            Lletra petita
-            <b>Remarcada</b>
-            <br>
-            = 1, m<sup>2</sup>
-        </p>
-    </section>
-
+  <tr>
     <!-- Enllaços -->
-    <section class="panel gray">
-        <h3>Aquí provar tots els tipus d'enllaços</h3>
+    <td class="gris enllacos" colspan="2">
+      <h3>Aquí provar tots els tipus d'enllaços</h3>
+      <a class="v" href="#menu">Tornar al menú</a> |
+      <a class="v" href="#taulaA">Tornar a la Taula A. Estructura</a> |
+      <a href="http://www.google.com">Google</a> |
+      <a href="http://www.calendarit.com">Calendarit</a>
+    </td>
+  </tr>
 
-        <a href="#">Tornar al menu</a> |
-        <a href="#">Tornar a la Taula A</a> |
-        <a href="#">Escriptura</a> |
-        <a href="https://www.google.com">Google</a> |
-        <a href="#">Calendari</a>
-    </section>
+  <tr>
+    <!-- Segona taula -->
+    <td class="groc" rowspan="2">
+      <h3>Inserirem un altre taula</h3>
+      Taula<br>Prova
+      <table class="prova">
+        <tr><td>A</td><td rowspan="2">B</td><td>C</td><td>D</td></tr>
+        <tr><td>E</td><td rowspan="2">G</td><td>F</td></tr>
+        <tr><td>H</td><td>I</td><td>J</td></tr>
+      </table>
+    </td>
 
-    <!-- Taula -->
-    <section class="panel yellow">
-        <h3>Inserirem un altre taula</h3>
+    <!-- Llistes ordenades -->
+    <td class="rosa">
+      <h3>Exemple de llistes ordenades</h3>
+      <ol>
+        <li>Aplicacions Web</li>
+        <li>Sistemes operatius en xarxa</li>
+        <li>Seguretat</li>
+        <li>Bases de dades</li>
+      </ol>
+    </td>
 
-        <div class="tabletitle">
-            Taula<br>
-            Prova
-        </div>
+    <!-- Llistes desordenades -->
+    <td class="verd">
+      <h3>Exemple de llistes desordenades</h3>
+      <ul>
+        <li>Aplicacions Web</li>
+        <li>Sistemes operatius en xarxa</li>
+        <li>Seguretat</li>
+        <li>Bases de dades</li>
+      </ul>
+    </td>
+  </tr>
 
-        <table class="mini">
-            <tr>
-                <td>A</td>
-                <td>B</td>
-                <td>C</td>
-                <td>D</td>
-            </tr>
-            <tr>
-                <td>E</td>
-                <td></td>
-                <td></td>
-                <td>F</td>
-            </tr>
-            <tr>
-                <td>H</td>
-                <td>I</td>
-                <td>G</td>
-                <td></td>
-            </tr>
-        </table>
-    </section>
-
-    <!-- Llista ordenada -->
-    <section class="panel pink">
-        <h3>Exemple de llistes ordenades</h3>
-
-        <ol>
-            <li>Aplicacions Web</li>
-            <li>Sistemes operatius en xarxa</li>
-            <li>Seguretat</li>
-            <li>Bases de dades</li>
-        </ol>
-    </section>
-
-    <!-- Llista desordenada -->
-    <section class="panel green">
-        <h3>Exemple de llistes desordenades</h3>
-
-        <ul>
-            <li>Aplicacions Web</li>
-            <li>Sistemes operatius en xarxa</li>
-            <li>Seguretat</li>
-            <li>Bases de dades</li>
-        </ul>
-    </section>
-
+  <tr>
     <!-- Imatge -->
-    <section class="panel purple">
-        <h3>Imatge</h3>
+    <td class="lila" colspan="2">
+      <h3>Imatge</h3>
+      <img class="imatge" src="imatge.jpg" alt="Imatge">
+    </td>
+  </tr>
 
-        <img src="imatge.png" alt="Imatge de codi font">
-    </section>
-
+  <tr>
     <!-- Codi font -->
-    <section class="panel bluegray">
-        <h3>Aquí hi anirà el codi font</h3>
-
-        <code>
-            function comprovar(){
-                if (document.f1.nom.value==""){
-                    alert("Això No potser!");
-                    return 0;
-                }
-            }
-        </code>
-    </section>
-
-</main>
+    <td class="codi" colspan="3">
+      <h3 style="font-family:'Times New Roman',serif;font-size:15px;">Aquí hi anirà el codi font</h3>
+      function comprovar(){ if (document.f1.nom.value==""){alert("Això no potser!"); return 0;} }
+    </td>
+  </tr>
+</table>
 
 </body>
 </html>
